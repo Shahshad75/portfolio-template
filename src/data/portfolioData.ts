@@ -1,0 +1,572 @@
+/**
+ * ⭐ ALL PORTFOLIO CONTENT LIVES HERE ⭐
+ *
+ * Everything wrapped in [BRACKETS] or marked "PLACEHOLDER" is sample content —
+ * replace it with your own name, handle, stats, posts and brand collabs.
+ * Images: drop files into /public/assets/... and point the paths below at them.
+ */
+import { ProjectItem, ExperimentItem, SkillCategory, CapabilityItem, BrandItem } from '../types/portfolio';
+
+// ─── Identity ────────────────────────────────────────────────────────────────
+export const CREATOR = {
+  firstName: "YOUR",
+  lastName: "NAME",
+  displayName: "YOUR NAME",
+  handle: "@yourhandle",
+  instagramUrl: "https://www.instagram.com/yourhandle/",
+  niche: "YOUR NICHE",
+  platform: "CONTENT CREATOR · YOUR CITY",
+  location: "YOUR CITY, COUNTRY",
+  year: "2026",
+  availability: "OPEN FOR BRAND COLLABS",
+  profileImage: "/assets/images/profile.svg",
+};
+
+// ─── Hero ────────────────────────────────────────────────────────────────────
+export const HERO_DATA = {
+  label: "hey, i'm",
+  intro:
+    "One line about what you make and who it's for — e.g. relatable reels, day vlogs and brand collabs. 1M+ views in the last 90 days.",
+  stats: [
+    // SAMPLE NUMBERS — replace with your own from Instagram Insights
+    { value: "10K", label: "Followers" },
+    { value: "1M", label: "Reel views · 90 days" },
+    { value: "300K", label: "Viewers · 90 days" },
+    { value: "5+", label: "Brand collabs" },
+  ],
+  stickyNotes: [
+    { text: "NEW POST EVERY WEEK", color: "yellow" as const, tag: "CONSISTENCY" },
+    { text: "YOUR CITY VIBES", color: "cyan" as const, tag: "HOME" },
+    { text: "VLOGS · COLLABS · RELATABLE", color: "pink" as const, tag: "CONTENT" },
+  ],
+  footnote: "hit follow, it's free",
+};
+
+// ─── About ───────────────────────────────────────────────────────────────────
+export const ABOUT_DATA = {
+  eyebrow: "about me!",
+  quote: "\"Your one-line story goes here — what you do by day, and what you create.\"",
+  paragraphs: [
+    "Who you are, where you're from, and what kind of content you make.",
+    "Your reach in plain words — views, people reached, who your audience is (age, location).",
+    "What you're working on right now, and what a brand gets when they work with you.",
+  ],
+  callout: "What you're focused on right now — e.g. better editing, a new series, more collabs.",
+  tags: [
+    { label: "Relatable Reels", color: "bg-crayon-yellow" },
+    { label: "Day Vlogs", color: "bg-crayon-pinkSoft" },
+    { label: "Brand Collabs", color: "bg-crayon-mint" },
+    { label: "Weekend Experiences", color: "bg-crayon-cyan" },
+    { label: "Your Language", color: "bg-crayon-orange" },
+  ],
+  principles: [
+    { number: "01", title: "Hook in 3 seconds", body: "Every video earns its first second." },
+    { number: "02", title: "Native, not an ad", body: "The brand becomes part of the story." },
+    { number: "03", title: "Edited with care", body: "Cleaner cuts and better sound, every time." },
+  ],
+  photos: [
+    { id: "PHOTO_1", label: "ON SET", caption: "a behind-the-scenes photo", src: "/assets/photos/photo-1.svg" },
+    { id: "PHOTO_2", label: "WEEKEND", caption: "an event or trip photo", src: "/assets/photos/photo-2.svg" },
+  ],
+  sticker: "✎ \"new post every week 🎬\"",
+};
+
+// ─── What I create (content formats) ────────────────────────────────────────
+export const CAPABILITIES_DATA: CapabilityItem[] = [
+  {
+    number: "01",
+    title: "REELS",
+    tagline: "Short-form video: trends, tutorials, storytelling & day-in-the-life",
+    accentColor: "bg-crayon-yellow text-ink border-ink",
+    rotation: "-rotate-1",
+  },
+  {
+    number: "02",
+    title: "CAROUSELS",
+    tagline: "Swipeable posts: tips, guides & photo dumps people save",
+    accentColor: "bg-crayon-mint text-ink border-ink",
+    rotation: "rotate-2",
+  },
+  {
+    number: "03",
+    title: "STORIES",
+    tagline: "Daily behind-the-scenes, polls, Q&As & link stickers",
+    accentColor: "bg-crayon-pink text-white border-ink",
+    rotation: "-rotate-2",
+  },
+  {
+    number: "04",
+    title: "UGC",
+    tagline: "Product-focused content for brands to run on their own channels",
+    accentColor: "bg-crayon-cyan text-ink border-ink",
+    rotation: "rotate-1",
+  },
+];
+
+// ─── Featured work (reels / posts / campaigns) ──────────────────────────────
+// Your best video per category. Put a frame from each video in public/assets/covers/
+// and point `poster.photo` at it.
+export const PROJECTS_DATA: ProjectItem[] = [
+  // One card per content category — put your best video of each type here.
+  {
+    id: "work-1",
+    projectNumber: "01 · PRESENTATION",
+    title: "YOUR PRESENTATION VIDEO TITLE",
+    category: "PRESENTER / BRAND VIDEO",
+    date: "2026",
+    shortDescription: "One sentence about this video and why it worked.",
+    cardTheme: "dark",
+    rotation: "-rotate-1",
+    tags: ["Tag one", "Tag two", "Tag three"],
+    metrics: [
+      { label: "Views", value: "250K" },
+      { label: "Format", value: "Reel" },
+      { label: "Language", value: "Your language" },
+    ],
+    facts: [
+      { label: "FORMAT", value: "Reel" },
+      { label: "TYPE", value: "Organic / Brand" },
+      { label: "VIEWS", value: "250K" },
+      { label: "PLATFORM", value: "Instagram" },
+    ],
+    overview: "One sentence about this video and why it worked.",
+    problem: "The idea or brief behind it.",
+    approach: "How you shot and edited it.",
+    process: ["Idea & hook", "Shoot", "Edit & audio", "Post"],
+    result: "What happened — views, comments, what the brand got.",
+    technologies: ["Instagram Reels"],
+    link: "https://www.instagram.com/yourhandle/",
+    poster: {
+      color: "#1f4fd1",
+      kicker: "sample",
+      title: ["YOUR", "VIDEO"],
+      tagline: "Replace me",
+      cutout: "/assets/covers/work-1.svg",
+      photo: "/assets/covers/work-1.svg",
+      views: "250K",
+    },
+    imagePlaceholderId: "IMG_POST_01",
+  },
+  {
+    id: "work-2",
+    projectNumber: "02 · TRIP VLOG",
+    title: "YOUR TRIP VLOG VIDEO TITLE",
+    category: "VLOG / TRAVEL",
+    date: "2026",
+    shortDescription: "One sentence about this video and why it worked.",
+    cardTheme: "yellow",
+    rotation: "rotate-1",
+    tags: ["Tag one", "Tag two", "Tag three"],
+    metrics: [
+      { label: "Views", value: "120K" },
+      { label: "Format", value: "Reel" },
+      { label: "Language", value: "Your language" },
+    ],
+    facts: [
+      { label: "FORMAT", value: "Reel" },
+      { label: "TYPE", value: "Organic / Brand" },
+      { label: "VIEWS", value: "120K" },
+      { label: "PLATFORM", value: "Instagram" },
+    ],
+    overview: "One sentence about this video and why it worked.",
+    problem: "The idea or brief behind it.",
+    approach: "How you shot and edited it.",
+    process: ["Idea & hook", "Shoot", "Edit & audio", "Post"],
+    result: "What happened — views, comments, what the brand got.",
+    technologies: ["Instagram Reels"],
+    link: "https://www.instagram.com/yourhandle/",
+    poster: {
+      color: "#e6287a",
+      kicker: "sample",
+      title: ["YOUR", "VIDEO"],
+      tagline: "Replace me",
+      cutout: "/assets/covers/work-2.svg",
+      photo: "/assets/covers/work-2.svg",
+      views: "120K",
+    },
+    imagePlaceholderId: "IMG_POST_02",
+  },
+  {
+    id: "work-3",
+    projectNumber: "03 · DAILY VLOG",
+    title: "YOUR DAILY VLOG VIDEO TITLE",
+    category: "VLOG / DAY IN MY LIFE",
+    date: "2026",
+    shortDescription: "One sentence about this video and why it worked.",
+    cardTheme: "white",
+    rotation: "-rotate-1",
+    tags: ["Tag one", "Tag two", "Tag three"],
+    metrics: [
+      { label: "Views", value: "40K" },
+      { label: "Format", value: "Reel" },
+      { label: "Language", value: "Your language" },
+    ],
+    facts: [
+      { label: "FORMAT", value: "Reel" },
+      { label: "TYPE", value: "Organic / Brand" },
+      { label: "VIEWS", value: "40K" },
+      { label: "PLATFORM", value: "Instagram" },
+    ],
+    overview: "One sentence about this video and why it worked.",
+    problem: "The idea or brief behind it.",
+    approach: "How you shot and edited it.",
+    process: ["Idea & hook", "Shoot", "Edit & audio", "Post"],
+    result: "What happened — views, comments, what the brand got.",
+    technologies: ["Instagram Reels"],
+    link: "https://www.instagram.com/yourhandle/",
+    poster: {
+      color: "#f06414",
+      kicker: "sample",
+      title: ["YOUR", "VIDEO"],
+      tagline: "Replace me",
+      cutout: "/assets/covers/work-3.svg",
+      photo: "/assets/covers/work-3.svg",
+      views: "40K",
+    },
+    imagePlaceholderId: "IMG_POST_03",
+  },
+  {
+    id: "work-4",
+    projectNumber: "04 · COLLAB",
+    title: "YOUR COLLAB VIDEO TITLE",
+    category: "COLLAB / BRAND REEL",
+    date: "2026",
+    shortDescription: "One sentence about this video and why it worked.",
+    cardTheme: "mint",
+    rotation: "rotate-1",
+    tags: ["Tag one", "Tag two", "Tag three"],
+    metrics: [
+      { label: "Views", value: "110K" },
+      { label: "Format", value: "Reel" },
+      { label: "Language", value: "Your language" },
+    ],
+    facts: [
+      { label: "FORMAT", value: "Reel" },
+      { label: "TYPE", value: "Organic / Brand" },
+      { label: "VIEWS", value: "110K" },
+      { label: "PLATFORM", value: "Instagram" },
+    ],
+    overview: "One sentence about this video and why it worked.",
+    problem: "The idea or brief behind it.",
+    approach: "How you shot and edited it.",
+    process: ["Idea & hook", "Shoot", "Edit & audio", "Post"],
+    result: "What happened — views, comments, what the brand got.",
+    technologies: ["Instagram Reels"],
+    link: "https://www.instagram.com/yourhandle/",
+    poster: {
+      color: "#0f8a4a",
+      kicker: "sample",
+      title: ["YOUR", "VIDEO"],
+      tagline: "Replace me",
+      cutout: "/assets/covers/work-4.svg",
+      photo: "/assets/covers/work-4.svg",
+      views: "110K",
+    },
+    imagePlaceholderId: "IMG_POST_04",
+  },
+  {
+    id: "work-5",
+    projectNumber: "05 · RELATABLE",
+    title: "YOUR RELATABLE VIDEO TITLE",
+    category: "RELATABLE / COMEDY",
+    date: "2026",
+    shortDescription: "One sentence about this video and why it worked.",
+    cardTheme: "dark",
+    rotation: "-rotate-1",
+    tags: ["Tag one", "Tag two", "Tag three"],
+    metrics: [
+      { label: "Views", value: "1M" },
+      { label: "Format", value: "Reel" },
+      { label: "Language", value: "Your language" },
+    ],
+    facts: [
+      { label: "FORMAT", value: "Reel" },
+      { label: "TYPE", value: "Organic / Brand" },
+      { label: "VIEWS", value: "1M" },
+      { label: "PLATFORM", value: "Instagram" },
+    ],
+    overview: "One sentence about this video and why it worked.",
+    problem: "The idea or brief behind it.",
+    approach: "How you shot and edited it.",
+    process: ["Idea & hook", "Shoot", "Edit & audio", "Post"],
+    result: "What happened — views, comments, what the brand got.",
+    technologies: ["Instagram Reels"],
+    link: "https://www.instagram.com/yourhandle/",
+    poster: {
+      color: "#6d28d9",
+      kicker: "sample",
+      title: ["YOUR", "VIDEO"],
+      tagline: "Replace me",
+      cutout: "/assets/covers/work-5.svg",
+      photo: "/assets/covers/work-5.svg",
+      views: "1M",
+    },
+    imagePlaceholderId: "IMG_POST_05",
+  },
+  {
+    id: "work-6",
+    projectNumber: "06 · WEEKEND SERIES",
+    title: "YOUR WEEKEND SERIES VIDEO TITLE",
+    category: "WEEKEND SERIES / EVENT",
+    date: "2026",
+    shortDescription: "One sentence about this video and why it worked.",
+    cardTheme: "yellow",
+    rotation: "rotate-1",
+    tags: ["Tag one", "Tag two", "Tag three"],
+    metrics: [
+      { label: "Views", value: "10K" },
+      { label: "Format", value: "Reel" },
+      { label: "Language", value: "Your language" },
+    ],
+    facts: [
+      { label: "FORMAT", value: "Reel" },
+      { label: "TYPE", value: "Organic / Brand" },
+      { label: "VIEWS", value: "10K" },
+      { label: "PLATFORM", value: "Instagram" },
+    ],
+    overview: "One sentence about this video and why it worked.",
+    problem: "The idea or brief behind it.",
+    approach: "How you shot and edited it.",
+    process: ["Idea & hook", "Shoot", "Edit & audio", "Post"],
+    result: "What happened — views, comments, what the brand got.",
+    technologies: ["Instagram Reels"],
+    link: "https://www.instagram.com/yourhandle/",
+    poster: {
+      color: "#0e7490",
+      kicker: "sample",
+      title: ["YOUR", "VIDEO"],
+      tagline: "Replace me",
+      cutout: "/assets/covers/work-6.svg",
+      photo: "/assets/covers/work-6.svg",
+      views: "10K",
+    },
+    imagePlaceholderId: "IMG_POST_06",
+  },
+];
+
+// ─── Brand collaborations ────────────────────────────────────────────────────
+export const BRANDS_DATA: BrandItem[] = [
+  // Replace with brands you've worked with (logo files go in public/assets/brands/)
+  { name: "BRAND ONE", type: "CATEGORY", url: "https://example.com/", logo: "/assets/brands/brand-1.svg" },
+  { name: "BRAND TWO", type: "CATEGORY", url: "https://example.com/", logo: "/assets/brands/brand-2.svg" },
+  { name: "BRAND THREE", type: "CATEGORY", url: "https://example.com/", logo: "/assets/brands/brand-3.svg" },
+  { name: "BRAND FOUR", type: "CATEGORY", url: "https://example.com/", logo: "/assets/brands/brand-4.svg" },
+];
+
+// ─── Content series (recurring formats on your page) ────────────────────────
+export const EXPERIMENTS_DATA: ExperimentItem[] = [
+  // THE HITS — your most-reached videos, highest first.
+  {
+    id: "hit-1",
+    number: "01",
+    title: "YOUR TOP VIDEO #1",
+    category: "SHORT DESCRIPTION",
+    year: "900K VIEWS",
+    note: "a short handwritten note",
+    rotation: "-rotate-2",
+    link: "https://www.instagram.com/yourhandle/",
+    poster: {
+      color: "#1f4fd1",
+      kicker: "sample",
+      title: ["TOP", "HIT"],
+      tagline: "Replace me",
+      cutout: "/assets/covers/hit-1.svg",
+      photo: "/assets/covers/hit-1.svg",
+      views: "900K",
+    },
+  },
+  {
+    id: "hit-2",
+    number: "02",
+    title: "YOUR TOP VIDEO #2",
+    category: "SHORT DESCRIPTION",
+    year: "750K VIEWS",
+    note: "a short handwritten note",
+    rotation: "rotate-1",
+    link: "https://www.instagram.com/yourhandle/",
+    poster: {
+      color: "#6d28d9",
+      kicker: "sample",
+      title: ["TOP", "HIT"],
+      tagline: "Replace me",
+      cutout: "/assets/covers/hit-2.svg",
+      photo: "/assets/covers/hit-2.svg",
+      views: "750K",
+    },
+  },
+  {
+    id: "hit-3",
+    number: "03",
+    title: "YOUR TOP VIDEO #3",
+    category: "SHORT DESCRIPTION",
+    year: "600K VIEWS",
+    note: "a short handwritten note",
+    rotation: "-rotate-1",
+    link: "https://www.instagram.com/yourhandle/",
+    poster: {
+      color: "#e6287a",
+      kicker: "sample",
+      title: ["TOP", "HIT"],
+      tagline: "Replace me",
+      cutout: "/assets/covers/hit-3.svg",
+      photo: "/assets/covers/hit-3.svg",
+      views: "600K",
+    },
+  },
+  {
+    id: "hit-4",
+    number: "04",
+    title: "YOUR TOP VIDEO #4",
+    category: "SHORT DESCRIPTION",
+    year: "500K VIEWS",
+    note: "a short handwritten note",
+    rotation: "rotate-2",
+    link: "https://www.instagram.com/yourhandle/",
+    poster: {
+      color: "#0f8a4a",
+      kicker: "sample",
+      title: ["TOP", "HIT"],
+      tagline: "Replace me",
+      cutout: "/assets/covers/hit-4.svg",
+      photo: "/assets/covers/hit-4.svg",
+      views: "500K",
+    },
+  },
+  {
+    id: "hit-5",
+    number: "05",
+    title: "YOUR TOP VIDEO #5",
+    category: "SHORT DESCRIPTION",
+    year: "420K VIEWS",
+    note: "a short handwritten note",
+    rotation: "-rotate-2",
+    link: "https://www.instagram.com/yourhandle/",
+    poster: {
+      color: "#f06414",
+      kicker: "sample",
+      title: ["TOP", "HIT"],
+      tagline: "Replace me",
+      cutout: "/assets/covers/hit-5.svg",
+      photo: "/assets/covers/hit-5.svg",
+      views: "420K",
+    },
+  },
+  {
+    id: "hit-6",
+    number: "06",
+    title: "YOUR TOP VIDEO #6",
+    category: "SHORT DESCRIPTION",
+    year: "380K VIEWS",
+    note: "a short handwritten note",
+    rotation: "rotate-1",
+    link: "https://www.instagram.com/yourhandle/",
+    poster: {
+      color: "#0e7490",
+      kicker: "sample",
+      title: ["TOP", "HIT"],
+      tagline: "Replace me",
+      cutout: "/assets/covers/hit-6.svg",
+      photo: "/assets/covers/hit-6.svg",
+      views: "380K",
+    },
+  },
+  {
+    id: "hit-7",
+    number: "07",
+    title: "YOUR TOP VIDEO #7",
+    category: "SHORT DESCRIPTION",
+    year: "300K VIEWS",
+    note: "a short handwritten note",
+    rotation: "-rotate-1",
+    link: "https://www.instagram.com/yourhandle/",
+    poster: {
+      color: "#d62839",
+      kicker: "sample",
+      title: ["TOP", "HIT"],
+      tagline: "Replace me",
+      cutout: "/assets/covers/hit-7.svg",
+      photo: "/assets/covers/hit-7.svg",
+      views: "300K",
+    },
+  },
+  {
+    id: "hit-8",
+    number: "08",
+    title: "YOUR TOP VIDEO #8",
+    category: "SHORT DESCRIPTION",
+    year: "250K VIEWS",
+    note: "a short handwritten note",
+    rotation: "rotate-2",
+    link: "https://www.instagram.com/yourhandle/",
+    poster: {
+      color: "#1d4ed8",
+      kicker: "sample",
+      title: ["TOP", "HIT"],
+      tagline: "Replace me",
+      cutout: "/assets/covers/hit-8.svg",
+      photo: "/assets/covers/hit-8.svg",
+      views: "250K",
+    },
+  },
+];
+
+// ─── Services / media kit ────────────────────────────────────────────────────
+export const SKILLS_DATA: SkillCategory[] = [
+  {
+    categoryName: "SPONSORED CONTENT",
+    accentColor: "border-ink bg-crayon-yellow",
+    skills: ["Sponsored Reel", "Story set (3 frames)", "Carousel post", "Link-in-bio placement"],
+  },
+  {
+    categoryName: "UGC PACKAGES",
+    accentColor: "border-ink bg-crayon-mint",
+    skills: ["Product demo video", "Unboxing", "Testimonial-style ad", "Raw footage + edits"],
+  },
+  {
+    categoryName: "PARTNERSHIPS",
+    accentColor: "border-ink bg-crayon-pinkSoft",
+    skills: ["Brand ambassador", "Product launches", "Giveaways", "Event coverage"],
+  },
+
+];
+
+// ─── Account insights (Instagram, 28 Aug – 26 Nov 2026) ─────────────────────
+export const INSIGHTS_DATA = {
+  // SAMPLE NUMBERS — copy yours from Instagram → Professional dashboard → Insights
+  period: "LAST 90 DAYS · SAMPLE DATA",
+  stats: [
+    { value: "1M", label: "Reel views" },
+    { value: "300K", label: "Unique viewers" },
+    { value: "50K", label: "Likes" },
+    { value: "20K", label: "Shares" },
+    { value: "3K", label: "Saves" },
+    { value: "1K", label: "Comments" },
+    { value: "40", label: "Reels posted" },
+    { value: "10K", label: "Followers" },
+  ],
+  ageRanges: [
+    { label: "13–17", value: 5 },
+    { label: "18–24", value: 40 },
+    { label: "25–34", value: 35 },
+    { label: "35–44", value: 12 },
+    { label: "45+", value: 8 },
+  ],
+  gender: { men: 55, women: 45 },
+  topCities: ["City A 12%", "City B 9%", "City C 7%", "City D 5%", "City E 4%"],
+  topCountries: ["Country A 80%", "Country B 6%", "Country C 3%", "Country D 2%", "Country E 1%"],
+};
+
+// ─── Contact ─────────────────────────────────────────────────────────────────
+export const CONTACT_DATA = {
+  eyebrow: "LET'S COLLAB",
+  heading: "Got a brand, a product, or an idea we should make together?",
+  body: "Send over a short brief — product, timeline and deliverables — and I'll get back with ideas and my media kit.",
+  email: "you@example.com",
+  location: "YOUR CITY (TIMEZONE)",
+  availability: "OPEN FOR BRAND COLLABS",
+  socials: [
+    { name: "INSTAGRAM", url: "https://www.instagram.com/yourhandle/" },
+    { name: "LINKEDIN", url: "https://www.linkedin.com/in/yourname/" },
+    { name: "EMAIL", url: "mailto:you@example.com" },
+  ],
+};

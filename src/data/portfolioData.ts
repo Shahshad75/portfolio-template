@@ -56,7 +56,7 @@ export const ABOUT_DATA = {
     { label: "Relatable Reels", color: "bg-crayon-yellow" },
     { label: "Day Vlogs", color: "bg-crayon-pinkSoft" },
     { label: "Brand Collabs", color: "bg-crayon-mint" },
-    { label: "Weekend Experiences", color: "bg-crayon-cyan" },
+    { label: "Travel", color: "bg-crayon-cyan" },
     { label: "Your Language", color: "bg-crayon-orange" },
   ],
   principles: [

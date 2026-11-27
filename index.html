@@ -13,21 +13,6 @@
   </head>
   <body class="bg-paper text-ink selection:bg-crayon-yellow selection:text-ink antialiased overflow-x-hidden min-h-screen">
     <div id="root"></div>
-
-    <!-- Netlify Forms: lets Netlify detect the "Book me" enquiry form at deploy time.
-         Keep these field names in sync with BookingEnquiryModal.tsx. -->
-    <form name="booking-enquiry" data-netlify="true" netlify-honeypot="bot-field" hidden>
-      <input name="bot-field" />
-      <input name="subject" />
-      <input name="brand" />
-      <textarea name="experience"></textarea>
-      <input name="sunday" />
-      <input name="location" />
-      <input name="budget" />
-      <input name="name" />
-      <input type="email" name="email" />
-      <input name="phone" />
-    </form>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

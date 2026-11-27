@@ -23,7 +23,6 @@ export const Navbar: React.FC = () => {
     { label: 'REACH', href: '#reach', id: 'reach' },
     { label: 'WORK', href: '#work', id: 'work' },
     { label: 'COLLABS', href: '#collabs', id: 'collabs' },
-    { label: 'BOOK ME', href: '#book', id: 'book' },
     { label: 'CONTACT', href: '#contact', id: 'contact' },
   ];
 

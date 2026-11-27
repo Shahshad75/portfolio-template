@@ -9,7 +9,6 @@ import { TrustedSection } from './components/TrustedSection';
 import { Experiments } from './components/Experiments';
 import { Skills } from './components/Skills';
 import { Reach } from './components/Reach';
-import { BookingSections } from './components/booking/BookingSections';
 import { Contact } from './components/Contact';
 import { Footer } from './components/Footer';
 
@@ -33,7 +32,6 @@ export const App: React.FC = () => {
         <FeaturedWork />
         <TrustedSection />
         <Experiments />
-        <BookingSections />
         <Skills />
         <Contact />
       </main>
